@@ -9,7 +9,7 @@ export const FABRICS: FabricSpec[] = [
     weaveType: "20s / 24s Compact Ring-Spun Knit",
     gsm: "240–280 GSM",
     shrinkageRate: "< 3% (Bio-washed)",
-    swatchImagePath: "/images/fabrics/organic-jersey.png",
+    swatchImagePath: "",
     bestFor: ["Boxy Tees", "Longsleeves", "Core Basics"],
     certifications: ["GOTS", "OEKO-TEX Standard 100"],
     description:
@@ -23,7 +23,7 @@ export const FABRICS: FabricSpec[] = [
     weaveType: "3-End Fleece / Unbrushed Loopback",
     gsm: "380–450 GSM",
     shrinkageRate: "< 2.5% (Pre-shrunk)",
-    swatchImagePath: "/images/fabrics/french-terry.png",
+    swatchImagePath: "",
     bestFor: ["Hoodies", "Crewnecks", "Heavyweight Sweatpants"],
     certifications: ["OEKO-TEX Standard 100", "BCI Cotton"],
     description:
@@ -37,7 +37,7 @@ export const FABRICS: FabricSpec[] = [
     weaveType: "Plain Slub Woven",
     gsm: "155–185 GSM",
     shrinkageRate: "< 2% (Enzyme stone-washed)",
-    swatchImagePath: "/images/fabrics/flax-linen.png",
+    swatchImagePath: "",
     bestFor: ["Resort Shirts", "Summer Trousers", "Co-ord Sets"],
     certifications: ["OEKO-TEX Standard 100", "European Flax Mill Partner"],
     description:
@@ -51,7 +51,7 @@ export const FABRICS: FabricSpec[] = [
     weaveType: "3x1 Diagonal Twill",
     gsm: "260–310 GSM",
     shrinkageRate: "< 2.5% (Sanforized)",
-    swatchImagePath: "/images/fabrics/cotton-twill.png",
+    swatchImagePath: "",
     bestFor: ["Pleated Trousers", "Workwear Jackets", "Overshirts"],
     certifications: ["OEKO-TEX Standard 100", "GOTS Option"],
     description:

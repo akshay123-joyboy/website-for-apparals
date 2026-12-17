@@ -1,5 +1,4 @@
 import { z } from "zod";
-import { BASE_GARMENTS } from "@/data/garments";
 
 export const MAX_TRYON_IMAGE_BYTES = 4 * 1024 * 1024; // 4 MB
 export const MAX_TECH_PACK_BYTES = 4 * 1024 * 1024; // 4 MB (fits serverless limits)
@@ -68,10 +67,8 @@ export const tryOnMetaSchema = z.object({
   garmentId: z
     .string()
     .trim()
-    .refine(
-      (id) => BASE_GARMENTS.some((g) => g.id === id || g.slug === id),
-      "Selected garment does not exist."
-    ),
+    .min(1, "Selected garment does not exist.")
+    .max(120),
   consent: z.literal("true", {
     errorMap: () => ({
       message: "Please confirm photo processing consent before running Try-On.",

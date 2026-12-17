@@ -13,7 +13,7 @@ export const BASE_GARMENTS: BaseGarment[] = [
     sampleLeadDays: "7–10 days",
     bulkLeadDays: "21–28 days",
     samplePriceUsd: 45,
-    imagePath: "/images/base-silhouettes/boxy-heavy-tee.png",
+    imagePath: "",
     fitNotes:
       "Wide rib collar (2.5 cm), relaxed boxy chest, twin-needle hem stitching.",
     customizableOptions: [
@@ -35,7 +35,7 @@ export const BASE_GARMENTS: BaseGarment[] = [
     sampleLeadDays: "10–12 days",
     bulkLeadDays: "25–32 days",
     samplePriceUsd: 68,
-    imagePath: "/images/base-silhouettes/loopback-zip-hoodie.png",
+    imagePath: "",
     fitNotes:
       "Double-lined hood without drawstrings, 2x2 heavyweight rib cuffs, YKK metal hardware option.",
     customizableOptions: [
@@ -57,7 +57,7 @@ export const BASE_GARMENTS: BaseGarment[] = [
     sampleLeadDays: "10–14 days",
     bulkLeadDays: "24–30 days",
     samplePriceUsd: 58,
-    imagePath: "/images/base-silhouettes/resort-linen-shirt.png",
+    imagePath: "",
     fitNotes:
       "Clean French-seamed side construction, mother-of-pearl or corozo nut buttons, straight split hem.",
     customizableOptions: [
@@ -79,7 +79,7 @@ export const BASE_GARMENTS: BaseGarment[] = [
     sampleLeadDays: "10–14 days",
     bulkLeadDays: "25–32 days",
     samplePriceUsd: 64,
-    imagePath: "/images/base-silhouettes/pleated-wide-trouser.png",
+    imagePath: "",
     fitNotes:
       "Bound interior waistband, horn-effect buttons, deep front pleats, bar-tacked stress points.",
     customizableOptions: [

@@ -39,11 +39,17 @@ export function GarmentPicker({
                   : "border-atelier-border bg-atelier-surface hover:border-atelier-secondary"
               }`}
             >
-              <img
-                src={garment.imagePath}
-                alt={garment.name}
-                className="h-20 w-16 shrink-0 rounded-lg border border-atelier-border bg-atelier-bg object-cover"
-              />
+              {garment.imagePath ? (
+                <img
+                  src={garment.imagePath}
+                  alt={garment.name}
+                  className="h-20 w-16 shrink-0 rounded-lg border border-atelier-border bg-atelier-bg object-cover"
+                />
+              ) : (
+                <div className="flex h-20 w-16 shrink-0 items-center justify-center rounded-lg border border-dashed border-atelier-border bg-atelier-bg px-1 text-center text-[10px] text-atelier-secondary">
+                  No Photo
+                </div>
+              )}
               <div className="min-w-0 flex-1">
                 <div className="flex items-start justify-between gap-2">
                   <p className="text-sm font-semibold text-atelier-ink">

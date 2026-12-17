@@ -140,7 +140,7 @@ export function PhotoUploader({
             Photo Privacy Confirmation:
           </strong>{" "}
           I confirm I have permission to use this photo. Uploaded photos are not
-          stored on {`Meridian Atelier's`} servers and are sent ephemerally to
+          stored on {`Dignity's`} servers and are sent ephemerally to
           FASHN AI solely to generate this preview.{" "}
           <Link
             href="/privacy-policy"

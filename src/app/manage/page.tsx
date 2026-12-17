@@ -624,11 +624,17 @@ export default function ManageCatalogPage() {
                       className="flex flex-col justify-between rounded-xl border border-atelier-border bg-atelier-surface p-4"
                     >
                       <div className="flex gap-3.5">
-                        <img
-                          src={g.imagePath}
-                          alt={g.name}
-                          className="h-24 w-20 shrink-0 rounded-lg border border-atelier-border bg-atelier-bg object-cover"
-                        />
+                        {g.imagePath ? (
+                          <img
+                            src={g.imagePath}
+                            alt={g.name}
+                            className="h-24 w-20 shrink-0 rounded-lg border border-atelier-border bg-atelier-bg object-cover"
+                          />
+                        ) : (
+                          <div className="flex h-24 w-20 shrink-0 items-center justify-center rounded-lg border border-dashed border-atelier-border bg-atelier-bg px-2 text-center text-[11px] text-atelier-secondary">
+                            No Photo
+                          </div>
+                        )}
                         <div className="min-w-0 flex-1">
                           <h3 className="truncate text-sm font-semibold text-atelier-ink">
                             {g.name}
@@ -863,11 +869,17 @@ export default function ManageCatalogPage() {
                       key={f.id}
                       className="flex flex-col justify-between overflow-hidden rounded-xl border border-atelier-border bg-atelier-surface"
                     >
-                      <img
-                        src={f.swatchImagePath}
-                        alt={f.name}
-                        className="h-36 w-full border-b border-atelier-border object-cover"
-                      />
+                      {f.swatchImagePath ? (
+                        <img
+                          src={f.swatchImagePath}
+                          alt={f.name}
+                          className="h-36 w-full border-b border-atelier-border object-cover"
+                        />
+                      ) : (
+                        <div className="flex h-36 w-full items-center justify-center border-b border-atelier-border bg-atelier-bg px-3 text-center text-xs text-atelier-secondary">
+                          No Real Apparel Photo Yet
+                        </div>
+                      )}
                       <div className="p-4">
                         <span className="font-mono text-[11px] font-semibold text-atelier-copper">
                           {f.gsm}

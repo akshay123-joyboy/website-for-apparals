@@ -69,11 +69,17 @@ export default async function CapabilitiesPage() {
                 key={garment.id}
                 className="flex flex-col justify-between rounded-xl border border-atelier-border bg-atelier-surface p-5 sm:flex-row sm:gap-5"
               >
-                <img
-                  src={garment.imagePath}
-                  alt={garment.name}
-                  className="h-52 w-full rounded-lg border border-atelier-border bg-atelier-bg object-cover sm:h-auto sm:w-40"
-                />
+                {garment.imagePath ? (
+                  <img
+                    src={garment.imagePath}
+                    alt={garment.name}
+                    className="h-52 w-full rounded-lg border border-atelier-border bg-atelier-bg object-cover sm:h-auto sm:w-40"
+                  />
+                ) : (
+                  <div className="flex h-52 w-full shrink-0 items-center justify-center rounded-lg border border-dashed border-atelier-border bg-atelier-bg px-3 text-center text-xs text-atelier-secondary sm:h-auto sm:w-40">
+                    Photo Pending
+                  </div>
+                )}
                 <div className="mt-4 flex flex-1 flex-col justify-between sm:mt-0">
                   <div>
                     <div className="flex items-start justify-between gap-2">
@@ -142,11 +148,17 @@ export default async function CapabilitiesPage() {
                 className="flex flex-col justify-between rounded-xl border border-atelier-border bg-atelier-bg overflow-hidden"
               >
                 <div>
-                  <img
-                    src={fabric.swatchImagePath}
-                    alt={fabric.name}
-                    className="h-36 w-full border-b border-atelier-border object-cover"
-                  />
+                  {fabric.swatchImagePath ? (
+                    <img
+                      src={fabric.swatchImagePath}
+                      alt={fabric.name}
+                      className="h-36 w-full border-b border-atelier-border object-cover"
+                    />
+                  ) : (
+                    <div className="flex h-36 w-full items-center justify-center border-b border-atelier-border bg-atelier-muted px-3 text-center text-xs text-atelier-secondary">
+                      Real Apparel Photo Pending
+                    </div>
+                  )}
                   <div className="p-4">
                     <span className="font-mono text-[11px] font-semibold text-atelier-copper">
                       {fabric.gsm}

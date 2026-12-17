@@ -9,11 +9,6 @@ export function HeroBanner() {
       {/* Subtle architectural textile backdrop */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-cover bg-center opacity-20 mix-blend-luminosity"
-        style={{ backgroundImage: "url('/images/hero/workshop-banner.png')" }}
-      />
-      <div
-        aria-hidden="true"
         className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-900/95 to-navy-900/80"
       />
       <div aria-hidden="true" className="bg-navy-grid absolute inset-0 opacity-60" />

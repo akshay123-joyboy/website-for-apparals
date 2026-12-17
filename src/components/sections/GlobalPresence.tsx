@@ -30,7 +30,7 @@ export function GlobalPresence() {
               Global Export Presence
             </p>
             <h2 className="mt-3 font-serif text-3xl font-bold text-white sm:text-4xl">
-              Direct From Tiruppur &amp; Bengaluru to Global Retail Doors
+              Direct From Tirupur, Tamil Nadu to Global Retail Doors
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-slate-300">
               Skip trading-company markups. Work directly with our sample room

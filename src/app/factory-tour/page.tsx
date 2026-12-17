@@ -12,21 +12,18 @@ const GALLERY = [
   {
     title: "Relaxation & Automated Layer Cutting",
     area: "Cutting Floor",
-    image: "/images/factory-tour/cutting-floor.png",
     details:
       "Knitted yardage rests flat for 24 hours prior to spreading and cutting so chest and body lengths remain consistent across every size run.",
   },
   {
     title: "Seam Density & Twin-Needle Coverstitch",
     area: "Sewing Line",
-    image: "/images/factory-tour/seam-inspection.png",
     details:
       "12–14 stitches per inch on lockstitch hems, reinforced collar binding tape, and clean 4-thread overlock interiors.",
   },
   {
     title: "Point-of-Measure & AQL 2.5 Audit Desk",
     area: "Final Quality Control",
-    image: "/images/factory-tour/qc-table.png",
     details:
       "Every batch is randomly sampled to AQL 2.5 tolerances, thread-trimmed, needle-scanned, steamed, and sealed in moisture-barrier export cartons.",
   },
@@ -67,11 +64,6 @@ export default function FactoryTourPage() {
                 key={item.title}
                 className="overflow-hidden rounded-xl border border-atelier-border bg-atelier-bg"
               >
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  className="h-60 w-full border-b border-atelier-border object-cover"
-                />
                 <div className="p-5">
                   <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-atelier-copper">
                     {item.area}

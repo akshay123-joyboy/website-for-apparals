@@ -27,7 +27,7 @@ export function Navbar() {
           onClick={() => setMobileOpen(false)}
         >
           <span className="flex h-9 w-9 items-center justify-center rounded-md bg-gold font-serif text-sm font-bold tracking-wider text-navy-950 shadow-sm">
-            MA
+            DA
           </span>
           <div className="leading-tight">
             <span className="block font-serif text-base font-bold tracking-tight text-white sm:text-lg">

@@ -5,21 +5,18 @@ const PROOF_CARDS = [
   {
     title: "Twin-Needle & Overlock Precision",
     metric: "12–14 SPI",
-    image: "/images/factory-tour/seam-inspection.png",
     caption:
       "Clean interior overlock finishing, bar-tacked pocket stress points, and color-matched core-spun thread.",
   },
   {
     title: "24h Fabric Relaxation & Cutting",
     metric: "±3% Shrinkage Cap",
-    image: "/images/factory-tour/cutting-floor.png",
     caption:
       "Knits are rested 24 hours on tension-free tables before laser-guided cutting to prevent post-wash torque.",
   },
   {
     title: "AQL 2.5 Measurement & Packing",
     metric: "100% Needle Scan",
-    image: "/images/factory-tour/qc-table.png",
     caption:
       "Every batch passes point-of-measure verification, steam pressing, moisture-barrier polybags, and export carton tests.",
   },
@@ -78,11 +75,6 @@ export function QualityProof() {
               key={card.title}
               className="overflow-hidden rounded-xl border border-atelier-border bg-white shadow-sm"
             >
-              <img
-                src={card.image}
-                alt={card.title}
-                className="h-48 w-full border-b border-atelier-border object-cover"
-              />
               <div className="p-5">
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="font-serif text-base font-bold text-navy-900">

@@ -13,7 +13,7 @@ import {
 import { BASE_GARMENTS } from "@/data/garments";
 import { FABRICS } from "@/data/fabrics";
 import { SITE_CONFIG } from "@/data/site";
-import type { RfqSubmissionResult } from "@/types/apparel";
+import type { BaseGarment, FabricSpec, RfqSubmissionResult } from "@/types/apparel";
 
 export function RfqForm() {
   const searchParams = useSearchParams();
@@ -54,9 +54,30 @@ export function RfqForm() {
   const [techPackFile, setTechPackFile] = useState<File | null>(null);
   const [honeypot, setHoneypot] = useState("");
 
+  const [garments, setGarments] = useState<BaseGarment[]>(BASE_GARMENTS);
+  const [fabrics, setFabrics] = useState<FabricSpec[]>(FABRICS);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [result, setResult] = useState<RfqSubmissionResult | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    fetch("/api/catalog", { cache: "no-store" })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!active || !data) return;
+        if (Array.isArray(data.garments) && data.garments.length) {
+          setGarments(data.garments);
+        }
+        if (Array.isArray(data.fabrics) && data.fabrics.length) {
+          setFabrics(data.fabrics);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useEffect(() => {
     if (initialGarment) setGarmentSlug(initialGarment);
@@ -341,7 +362,7 @@ export function RfqForm() {
             className="mt-1.5 w-full rounded-md border border-atelier-border bg-atelier-bg px-3 py-2 text-sm text-atelier-ink focus:border-atelier-accent focus:outline-none"
           >
             <option value="">Custom Tech Pack / Other</option>
-            {BASE_GARMENTS.map((g) => (
+            {garments.map((g) => (
               <option key={g.id} value={g.slug}>
                 {g.name} ({g.gsmRange})
               </option>
@@ -359,7 +380,7 @@ export function RfqForm() {
             className="mt-1.5 w-full rounded-md border border-atelier-border bg-atelier-bg px-3 py-2 text-sm text-atelier-ink focus:border-atelier-accent focus:outline-none"
           >
             <option value="">Recommend best mill fabric</option>
-            {FABRICS.map((f) => (
+            {fabrics.map((f) => (
               <option key={f.id} value={f.slug}>
                 {f.name} ({f.gsm})
               </option>

@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { ArrowRight, Sparkles } from "lucide-react";
-import { BASE_GARMENTS } from "@/data/garments";
+import { getCatalog } from "@/lib/catalog";
 
-export function ProductRangeGrid() {
+export async function ProductRangeGrid() {
+  const { garments } = await getCatalog();
   return (
     <section className="border-b border-atelier-border bg-atelier-bg py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -24,24 +25,30 @@ export function ProductRangeGrid() {
             href="/capabilities"
             className="inline-flex items-center gap-1.5 rounded-md bg-gold px-4 py-2.5 text-xs font-semibold text-navy-950 shadow-sm transition hover:bg-gold-light sm:text-sm"
           >
-            View Full Catalog
+            View Full Catalog ({garments.length})
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
 
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {BASE_GARMENTS.map((garment) => (
+          {garments.slice(0, 8).map((garment) => (
             <Link
               key={garment.id}
               href={`/studio?garment=${encodeURIComponent(garment.slug)}`}
               className="group relative overflow-hidden rounded-xl border border-atelier-border bg-navy-900 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
             >
-              <div className="aspect-[4/5] w-full overflow-hidden bg-atelier-muted">
-                <img
-                  src={garment.imagePath}
-                  alt={garment.name}
-                  className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-                />
+              <div className="aspect-[4/5] w-full overflow-hidden bg-navy-950/60">
+                {garment.imagePath ? (
+                  <img
+                    src={garment.imagePath}
+                    alt={garment.name}
+                    className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                  />
+                ) : (
+                  <div className="flex h-full w-full items-center justify-center px-4 text-center text-xs font-medium uppercase tracking-wider text-slate-400">
+                    Photo Pending
+                  </div>
+                )}
               </div>
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950 via-navy-950/90 to-transparent p-5 pt-14 text-white">
                 <span className="inline-block rounded-full border border-gold/40 bg-navy-900/80 px-2.5 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-gold-light">

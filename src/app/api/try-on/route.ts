@@ -78,6 +78,15 @@ export async function POST(request: Request) {
         { status: 404 }
       );
     }
+    if (!garment.imagePath) {
+      return NextResponse.json(
+        {
+          error:
+            "This product does not have a photo yet. Upload a product photo in /manage first.",
+        },
+        { status: 400 }
+      );
+    }
 
     // Consume rate-limit quota only after validating input
     const clientIp = extractClientIp(request);

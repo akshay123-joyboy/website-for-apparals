@@ -1,0 +1,1175 @@
+{
+  "garments": [
+    {
+      "id": "dignity-polo-tee-01",
+      "slug": "dignity-polo-tee-01",
+      "name": "Casual Polo Shirt #01",
+      "category": "tops",
+      "silhouetteType": "Collar Polo Knit",
+      "gsmRange": "220–260 GSM",
+      "defaultFabricId": "combed-pique-knit",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 48,
+      "imagePath": "/uploads/products/dignity-p1-01.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-02",
+      "slug": "dignity-polo-tee-02",
+      "name": "Casual Polo Shirt #02",
+      "category": "tops",
+      "silhouetteType": "Collar Polo Knit",
+      "gsmRange": "220–260 GSM",
+      "defaultFabricId": "combed-pique-knit",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 48,
+      "imagePath": "/uploads/products/dignity-p1-02.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-03",
+      "slug": "dignity-polo-tee-03",
+      "name": "Casual Polo Shirt #03",
+      "category": "tops",
+      "silhouetteType": "Collar Polo Knit",
+      "gsmRange": "220–260 GSM",
+      "defaultFabricId": "combed-pique-knit",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 48,
+      "imagePath": "/uploads/products/dignity-p1-03.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-04",
+      "slug": "dignity-polo-tee-04",
+      "name": "Casual Polo Shirt #04",
+      "category": "tops",
+      "silhouetteType": "Collar Polo Knit",
+      "gsmRange": "220–260 GSM",
+      "defaultFabricId": "combed-pique-knit",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 48,
+      "imagePath": "/uploads/products/dignity-p1-04.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-05",
+      "slug": "dignity-polo-tee-05",
+      "name": "Casual Polo Shirt #05",
+      "category": "tops",
+      "silhouetteType": "Collar Polo Knit",
+      "gsmRange": "220–260 GSM",
+      "defaultFabricId": "combed-pique-knit",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 48,
+      "imagePath": "/uploads/products/dignity-p1-05.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-06",
+      "slug": "dignity-polo-tee-06",
+      "name": "Casual Polo Shirt #06",
+      "category": "tops",
+      "silhouetteType": "Collar Polo Knit",
+      "gsmRange": "220–260 GSM",
+      "defaultFabricId": "combed-pique-knit",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 48,
+      "imagePath": "/uploads/products/dignity-p1-06.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-07",
+      "slug": "dignity-polo-tee-07",
+      "name": "Casual Polo Shirt #07",
+      "category": "tops",
+      "silhouetteType": "Collar Polo Knit",
+      "gsmRange": "220–260 GSM",
+      "defaultFabricId": "combed-pique-knit",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 48,
+      "imagePath": "/uploads/products/dignity-p1-07.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-08",
+      "slug": "dignity-polo-tee-08",
+      "name": "Casual Polo Shirt #08",
+      "category": "tops",
+      "silhouetteType": "Collar Polo Knit",
+      "gsmRange": "220–260 GSM",
+      "defaultFabricId": "combed-pique-knit",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 48,
+      "imagePath": "/uploads/products/dignity-p1-08.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-09",
+      "slug": "dignity-polo-tee-09",
+      "name": "Casual Graphic Tee #09",
+      "category": "tops",
+      "silhouetteType": "Crewneck Casual Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p1-09.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-10",
+      "slug": "dignity-polo-tee-10",
+      "name": "Casual Graphic Tee #10",
+      "category": "tops",
+      "silhouetteType": "Crewneck Casual Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p1-10.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-11",
+      "slug": "dignity-polo-tee-11",
+      "name": "Casual Graphic Tee #11",
+      "category": "tops",
+      "silhouetteType": "Crewneck Casual Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p1-11.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-12",
+      "slug": "dignity-polo-tee-12",
+      "name": "Casual Graphic Tee #12",
+      "category": "tops",
+      "silhouetteType": "Crewneck Casual Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p1-12.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-13",
+      "slug": "dignity-polo-tee-13",
+      "name": "Casual Graphic Tee #13",
+      "category": "tops",
+      "silhouetteType": "Crewneck Casual Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p1-13.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-14",
+      "slug": "dignity-polo-tee-14",
+      "name": "Casual Graphic Tee #14",
+      "category": "tops",
+      "silhouetteType": "Crewneck Casual Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p1-14.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-polo-tee-15",
+      "slug": "dignity-polo-tee-15",
+      "name": "Casual Graphic Tee #15",
+      "category": "tops",
+      "silhouetteType": "Crewneck Casual Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p1-15.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Bio-washed finish, export-grade stitching, and custom label ready.",
+      "customizableOptions": [
+        "Custom Pantone garment dye",
+        "Woven neck & care labels",
+        "Screen print / embroidery",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-01",
+      "slug": "dignity-casual-01",
+      "name": "Casual Print Tee #01",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-01.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-02",
+      "slug": "dignity-casual-02",
+      "name": "Casual Print Tee #02",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-02.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-03",
+      "slug": "dignity-casual-03",
+      "name": "Casual Print Tee #03",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-03.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-04",
+      "slug": "dignity-casual-04",
+      "name": "Casual Print Tee #04",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-04.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-05",
+      "slug": "dignity-casual-05",
+      "name": "Casual Print Tee #05",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-05.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-06",
+      "slug": "dignity-casual-06",
+      "name": "Casual Print Tee #06",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-06.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-07",
+      "slug": "dignity-casual-07",
+      "name": "Casual Print Tee #07",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-07.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-08",
+      "slug": "dignity-casual-08",
+      "name": "Casual Print Tee #08",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-08.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-09",
+      "slug": "dignity-casual-09",
+      "name": "Casual Print Tee #09",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-09.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-10",
+      "slug": "dignity-casual-10",
+      "name": "Casual Print Tee #10",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-10.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-11",
+      "slug": "dignity-casual-11",
+      "name": "Casual Print Tee #11",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-11.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-12",
+      "slug": "dignity-casual-12",
+      "name": "Casual Print Tee #12",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-12.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-13",
+      "slug": "dignity-casual-13",
+      "name": "Casual Print Tee #13",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-13.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-14",
+      "slug": "dignity-casual-14",
+      "name": "Casual Print Tee #14",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-14.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-15",
+      "slug": "dignity-casual-15",
+      "name": "Casual Print Tee #15",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-15.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-16",
+      "slug": "dignity-casual-16",
+      "name": "Casual Print Tee #16",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-16.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-17",
+      "slug": "dignity-casual-17",
+      "name": "Casual Print Tee #17",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-17.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-18",
+      "slug": "dignity-casual-18",
+      "name": "Casual Print Tee #18",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-18.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-19",
+      "slug": "dignity-casual-19",
+      "name": "Casual Print Tee #19",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-19.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-20",
+      "slug": "dignity-casual-20",
+      "name": "Casual Print Tee #20",
+      "category": "tops",
+      "silhouetteType": "Casual Crewneck Tee",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 38,
+      "imagePath": "/uploads/products/dignity-p2-20.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-21",
+      "slug": "dignity-casual-21",
+      "name": "Girls' Casual Dress #21",
+      "category": "one-pieces",
+      "silhouetteType": "Flared Casual Dress",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 46,
+      "imagePath": "/uploads/products/dignity-p2-21.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-casual-22",
+      "slug": "dignity-casual-22",
+      "name": "Girls' Casual Dress #22",
+      "category": "one-pieces",
+      "silhouetteType": "Flared Casual Dress",
+      "gsmRange": "180–220 GSM",
+      "defaultFabricId": "combed-organic-jersey",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 46,
+      "imagePath": "/uploads/products/dignity-p2-22.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Soft-hand reactive print / AOP with colorfast export wash.",
+      "customizableOptions": [
+        "Custom chest or all-over print",
+        "Woven neck & care labels",
+        "Custom Pantone colorway",
+        "UK / CA / ZA size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-01",
+      "slug": "dignity-loungewear-01",
+      "name": "Loungewear & Pajama Set #01",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-01.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-02",
+      "slug": "dignity-loungewear-02",
+      "name": "Loungewear & Pajama Set #02",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-02.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-03",
+      "slug": "dignity-loungewear-03",
+      "name": "Loungewear & Pajama Set #03",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-03.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-04",
+      "slug": "dignity-loungewear-04",
+      "name": "Loungewear & Pajama Set #04",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-04.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-05",
+      "slug": "dignity-loungewear-05",
+      "name": "Loungewear & Pajama Set #05",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-05.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-06",
+      "slug": "dignity-loungewear-06",
+      "name": "Loungewear & Pajama Set #06",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-06.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-07",
+      "slug": "dignity-loungewear-07",
+      "name": "Loungewear & Pajama Set #07",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-07.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-08",
+      "slug": "dignity-loungewear-08",
+      "name": "Loungewear & Pajama Set #08",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-08.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-09",
+      "slug": "dignity-loungewear-09",
+      "name": "Loungewear & Pajama Set #09",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-09.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-10",
+      "slug": "dignity-loungewear-10",
+      "name": "Loungewear & Pajama Set #10",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-10.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-11",
+      "slug": "dignity-loungewear-11",
+      "name": "Loungewear & Pajama Set #11",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-11.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-12",
+      "slug": "dignity-loungewear-12",
+      "name": "Loungewear & Pajama Set #12",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-12.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-13",
+      "slug": "dignity-loungewear-13",
+      "name": "Loungewear & Pajama Set #13",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-13.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-14",
+      "slug": "dignity-loungewear-14",
+      "name": "Loungewear & Pajama Set #14",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-14.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    },
+    {
+      "id": "dignity-loungewear-15",
+      "slug": "dignity-loungewear-15",
+      "name": "Loungewear & Pajama Set #15",
+      "category": "one-pieces",
+      "silhouetteType": "2-Piece Co-ord / Nightwear",
+      "gsmRange": "170–210 GSM",
+      "defaultFabricId": "brushed-cotton-lounge",
+      "moqUnits": 50,
+      "sampleLeadDays": "7–10 days",
+      "bulkLeadDays": "21–28 days",
+      "samplePriceUsd": 52,
+      "imagePath": "/uploads/products/dignity-p3-15.jpg",
+      "fitNotes": "Manufactured in Tirupur, Tamil Nadu. Breathable combed cotton jersey & woven check bottoms.",
+      "customizableOptions": [
+        "Custom yarn-dyed check or print",
+        "Elasticated drawstring waist",
+        "Private label packaging",
+        "Custom size grading"
+      ]
+    }
+  ],
+  "fabrics": [
+    {
+      "id": "combed-organic-jersey",
+      "slug": "combed-organic-jersey",
+      "name": "Combed Single Jersey (Real Apparel)",
+      "composition": "100% Combed Ring-Spun Cotton",
+      "weaveType": "Single Jersey Knit",
+      "gsm": "180–240 GSM",
+      "shrinkageRate": "< 3% (Bio-washed)",
+      "swatchImagePath": "/uploads/products/dignity-p2-02.jpg",
+      "bestFor": [
+        "Casual Tees",
+        "Graphic Prints",
+        "Girls' Dresses"
+      ],
+      "certifications": [
+        "OEKO-TEX Standard 100",
+        "GOTS Option"
+      ],
+      "description": "Smooth, bio-washed Tirupur cotton jersey engineered for crisp screen prints, all-over prints, and everyday casual wear."
+    },
+    {
+      "id": "combed-pique-knit",
+      "slug": "combed-pique-knit",
+      "name": "Combed Cotton Pique (Real Apparel)",
+      "composition": "100% Combed Cotton",
+      "weaveType": "Honeycomb Pique Knit",
+      "gsm": "220–260 GSM",
+      "shrinkageRate": "< 2.5% (Pre-shrunk)",
+      "swatchImagePath": "/uploads/products/dignity-p1-01.jpg",
+      "bestFor": [
+        "Polo Shirts",
+        "Smart Casual Tops",
+        "Collar Knits"
+      ],
+      "certifications": [
+        "OEKO-TEX Standard 100"
+      ],
+      "description": "Breathable structured pique knit paired with flat-knit rib collars and cuffs for export-grade casual polos."
+    },
+    {
+      "id": "brushed-cotton-lounge",
+      "slug": "brushed-cotton-lounge",
+      "name": "Soft Loungewear & Check Cotton (Real Apparel)",
+      "composition": "100% Combed Cotton / Yarn-Dyed Flannel",
+      "weaveType": "Single Jersey & Yarn-Dyed Woven",
+      "gsm": "170–210 GSM",
+      "shrinkageRate": "< 3% (Pre-washed)",
+      "swatchImagePath": "/uploads/products/dignity-p3-02.jpg",
+      "bestFor": [
+        "Pajama Sets",
+        "Loungewear Co-ords",
+        "Nightdresses"
+      ],
+      "certifications": [
+        "OEKO-TEX Standard 100"
+      ],
+      "description": "Ultra-soft cotton jersey tops paired with breathable yarn-dyed check bottoms for year-round sleepwear and loungewear."
+    },
+    {
+      "id": "all-over-print-jersey",
+      "slug": "all-over-print-jersey",
+      "name": "All-Over Print & Tie-Dye Jersey (Real Apparel)",
+      "composition": "100% Combed Cotton",
+      "weaveType": "Reactive & Rotary Printed Knit",
+      "gsm": "180–220 GSM",
+      "shrinkageRate": "< 3% (Enzyme-washed)",
+      "swatchImagePath": "/uploads/products/dignity-p1-10.jpg",
+      "bestFor": [
+        "AOP Tees",
+        "Tie-Dye Capsules",
+        "Kids & Youth Casual"
+      ],
+      "certifications": [
+        "OEKO-TEX Standard 100"
+      ],
+      "description": "Colorfast rotary and reactive prints with soft handfeel that hold vibrancy across repeated retail wash cycles."
+    }
+  ]
+}

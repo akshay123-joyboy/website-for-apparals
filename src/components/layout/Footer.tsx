@@ -17,7 +17,7 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-3">
               <span className="flex h-9 w-9 items-center justify-center rounded-md bg-gold font-serif text-sm font-bold text-navy-950">
-                MA
+                DA
               </span>
               <div>
                 <span className="block font-serif text-lg font-bold text-white">
@@ -62,6 +62,11 @@ export function Footer() {
               <li>
                 <Link href="/studio" className="hover:text-white">
                   AI Virtual Fit Studio
+                </Link>
+              </li>
+              <li>
+                <Link href="/manage" className="hover:text-white">
+                  Upload Products &amp; Fabrics
                 </Link>
               </li>
               <li>

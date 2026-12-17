@@ -12,12 +12,12 @@ const serverEnvSchema = z.object({
     .string()
     .email()
     .optional()
-    .default("exports@example-atelier.com"),
+    .default("murali@dignityapparel.in"),
   RFQ_FROM_EMAIL: z
     .string()
     .min(3)
     .optional()
-    .default("Meridian Atelier <onboarding@resend.dev>"),
+    .default("Dignity <onboarding@resend.dev>"),
   TRYON_MAX_PER_IP: z.coerce.number().int().positive().optional().default(3),
   TRYON_WINDOW_SECONDS: z.coerce
     .number()

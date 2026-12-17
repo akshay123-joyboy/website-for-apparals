@@ -1,18 +1,18 @@
 export const SITE_CONFIG = {
-  brandName: "Meridian Atelier",
-  tagline: "Small-Batch Cut & Sew Export Manufacturing",
-  factoryLocation: "Tiruppur & Bengaluru Corridor, India",
+  brandName: "Dignity",
+  tagline: "Manufacturing Casual Wear",
+  factoryLocation: "Tirupur, Tamil Nadu, India",
   exportMarkets: [
     { code: "UK", name: "United Kingdom", transitAir: "4–6 days via DHL/FedEx" },
     { code: "CA", name: "Canada", transitAir: "5–7 days via DHL/FedEx" },
     { code: "ZA", name: "South Africa", transitAir: "5–8 days via DHL/FedEx" },
   ],
   contact: {
-    email: "exports@example-atelier.com",
-    whatsappNumber: "+919000000000",
-    whatsappDisplay: "+91 90000 00000",
+    email: "murali@dignityapparel.in",
+    whatsappNumber: "+919655612429",
+    whatsappDisplay: "+91 96556 12429",
     whatsappUrl:
-      "https://wa.me/919000000000?text=Hi%20Meridian%20Atelier%2C%20I%20would%20like%20to%20discuss%20a%20sample%20or%20bulk%20apparel%20order.",
+      "https://wa.me/919655612429?text=Hi%20Dignity%2C%20I%20would%20like%20to%20discuss%20a%20sample%20or%20bulk%20casual%20wear%20order.",
     responseSla: "24-Hour Quote Turnaround",
   },
   standards: {
