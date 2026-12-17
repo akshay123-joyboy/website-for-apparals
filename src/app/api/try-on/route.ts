@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getGarmentBySlug } from "@/data/garments";
+import { getGarmentByIdOrSlug } from "@/lib/catalog";
 import { isFashnConfigured, startFashnTryOn } from "@/lib/fashn";
 import { consumeTryOnQuota, extractClientIp } from "@/lib/rateLimit";
 import {
@@ -71,7 +71,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const garment = getGarmentBySlug(metaParsed.data.garmentId);
+    const garment = await getGarmentByIdOrSlug(metaParsed.data.garmentId);
     if (!garment) {
       return NextResponse.json(
         { error: "Selected base garment not found." },

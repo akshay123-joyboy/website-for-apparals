@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
-import { SITE_CONFIG } from "@/data/site";
 import { getSiteUrl } from "@/lib/env";
 
 const siteUrl = getSiteUrl();
@@ -10,15 +9,15 @@ const siteUrl = getSiteUrl();
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${SITE_CONFIG.brandName} | Low-MOQ Cut & Sew Apparel Export`,
-    template: `%s | ${SITE_CONFIG.brandName}`,
+    default: "Dignity Apparels | Low-MOQ Cut & Sew Apparel Export",
+    template: "%s | Dignity Apparels",
   },
   description:
     "Low-MOQ cut-and-sew apparel manufacturing & ready-to-customize heavyweight silhouettes exporting to the UK, Canada, and South Africa. 24-hour RFQ quotes & AI Virtual Fit Studio.",
   openGraph: {
     type: "website",
-    siteName: SITE_CONFIG.brandName,
-    title: `${SITE_CONFIG.brandName} | Small-Batch Cut & Sew Export Manufacturing`,
+    siteName: "Dignity Apparels",
+    title: "Dignity Apparels | Small-Batch Cut & Sew Export Manufacturing",
     description:
       "50+ unit MOQs, 7–12 day physical samples, AQL 2.5 inspection, and interactive AI Virtual Fit previews.",
   },

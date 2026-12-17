@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, FileDown, Sparkles, Check } from "lucide-react";
-import { BASE_GARMENTS } from "@/data/garments";
-import { FABRICS } from "@/data/fabrics";
+import { getCatalog } from "@/lib/catalog";
 import { TwoTierModel } from "@/components/sections/TwoTierModel";
+
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Capabilities, MOQs & Mill Fabrics",
@@ -11,7 +12,8 @@ export const metadata: Metadata = {
     "Compare Cut-and-Sew vs. Ready-to-Customize silhouettes, MOQs from 50 units, certified organic cotton, French terry, flax linen, and lead times.",
 };
 
-export default function CapabilitiesPage() {
+export default async function CapabilitiesPage() {
+  const { garments, fabrics } = await getCatalog();
   return (
     <div>
       <section className="bg-navy-grid border-b border-white/10 py-16 text-white sm:py-20">
@@ -62,7 +64,7 @@ export default function CapabilitiesPage() {
           </p>
 
           <div className="mt-8 grid gap-6 md:grid-cols-2">
-            {BASE_GARMENTS.map((garment) => (
+            {garments.map((garment) => (
               <article
                 key={garment.id}
                 className="flex flex-col justify-between rounded-xl border border-atelier-border bg-atelier-surface p-5 sm:flex-row sm:gap-5"
@@ -134,7 +136,7 @@ export default function CapabilitiesPage() {
           </p>
 
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {FABRICS.map((fabric) => (
+            {fabrics.map((fabric) => (
               <div
                 key={fabric.id}
                 className="flex flex-col justify-between rounded-xl border border-atelier-border bg-atelier-bg overflow-hidden"

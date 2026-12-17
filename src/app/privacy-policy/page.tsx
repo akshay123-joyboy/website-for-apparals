@@ -4,7 +4,7 @@ import { SITE_CONFIG } from "@/data/site";
 export const metadata: Metadata = {
   title: "Privacy & Tech-Pack Confidentiality",
   description:
-    "How Meridian Atelier handles AI Virtual Fit Studio photos, buyer contact details, and proprietary apparel tech packs.",
+    "How Dignity handles AI Virtual Fit Studio photos, buyer contact details, and proprietary apparel tech packs.",
 };
 
 export default function PrivacyPolicyPage() {

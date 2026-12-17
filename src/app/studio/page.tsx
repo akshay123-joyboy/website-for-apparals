@@ -19,9 +19,30 @@ function StudioContent() {
   const searchParams = useSearchParams();
   const initialSlug = searchParams.get("garment");
 
+  const [garments, setGarments] = useState<BaseGarment[]>(BASE_GARMENTS);
   const [selectedGarment, setSelectedGarment] = useState<BaseGarment>(
     () => (initialSlug && getGarmentBySlug(initialSlug)) || BASE_GARMENTS[0]
   );
+
+  useEffect(() => {
+    let active = true;
+    fetch("/api/catalog", { cache: "no-store" })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!active || !data?.garments?.length) return;
+        const list = data.garments as BaseGarment[];
+        setGarments(list);
+        const matched =
+          (initialSlug &&
+            list.find((g) => g.slug === initialSlug || g.id === initialSlug)) ||
+          list[0];
+        if (matched) setSelectedGarment(matched);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [initialSlug]);
 
   const [buyerFile, setBuyerFile] = useState<File | null>(null);
   const [buyerPreviewUrl, setBuyerPreviewUrl] = useState<string | null>(null);
@@ -257,7 +278,7 @@ function StudioContent() {
         <div className="grid gap-8 lg:grid-cols-12">
         <div className="space-y-6 lg:col-span-5">
           <GarmentPicker
-            garments={BASE_GARMENTS}
+            garments={garments}
             selectedId={selectedGarment.id}
             onSelect={(g) => {
               setSelectedGarment(g);

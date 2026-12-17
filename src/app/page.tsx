@@ -8,6 +8,8 @@ import { QualityProof } from "@/components/sections/QualityProof";
 import { PartnerCtaBanner } from "@/components/sections/PartnerCtaBanner";
 import { FaqAccordion } from "@/components/sections/FaqAccordion";
 
+export const dynamic = "force-dynamic";
+
 export default function HomePage() {
   return (
     <>
