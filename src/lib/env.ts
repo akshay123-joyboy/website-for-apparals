@@ -1,6 +1,11 @@
 import { z } from "zod";
 
 const serverEnvSchema = z.object({
+  GEMINI_API_KEY: z.string().optional().default(""),
+  GEMINI_TRYON_MODEL: z
+    .string()
+    .optional()
+    .default("gemini-2.5-flash-image"),
   FASHN_API_KEY: z.string().optional().default(""),
   FASHN_API_BASE_URL: z
     .string()

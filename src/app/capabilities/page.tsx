@@ -82,13 +82,10 @@ export default async function CapabilitiesPage() {
                 )}
                 <div className="mt-4 flex flex-1 flex-col justify-between sm:mt-0">
                   <div>
-                    <div className="flex items-start justify-between gap-2">
+                    <div>
                       <h3 className="text-lg font-semibold text-atelier-ink">
                         {garment.name}
                       </h3>
-                      <span className="rounded bg-atelier-muted px-2 py-0.5 font-mono text-xs font-semibold text-atelier-copper">
-                        MOQ {garment.moqUnits}
-                      </span>
                     </div>
                     <p className="mt-0.5 text-xs text-atelier-secondary">
                       {garment.silhouetteType} &bull; {garment.gsmRange}
@@ -121,7 +118,7 @@ export default async function CapabilitiesPage() {
                       href={`/rfq?garment=${encodeURIComponent(garment.slug)}&fabric=${encodeURIComponent(garment.defaultFabricId)}&tier=base-silhouette`}
                       className="inline-flex items-center gap-1 rounded-md bg-atelier-accent px-3 py-1.5 text-xs font-semibold text-white hover:bg-atelier-accent-hover"
                     >
-                      Order Sample (${garment.samplePriceUsd})
+                      Request Sample
                     </Link>
                   </div>
                 </div>

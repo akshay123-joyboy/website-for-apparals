@@ -39,7 +39,8 @@ export default function PrivacyPolicyPage() {
               buyer or model photographs
             </strong>{" "}
             on our application servers. Images are processed ephemerally via the
-            FASHN AI API in accordance with their inference retention policy.
+            Google Gemini AI API in accordance with their inference retention
+            policy.
           </p>
         </section>
 

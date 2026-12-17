@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { isFashnConfigured, startFashnEdit } from "@/lib/fashn";
+import { isGeminiConfigured, runGeminiEdit } from "@/lib/gemini";
 import { consumeTryOnQuota, extractClientIp } from "@/lib/rateLimit";
 import { tryOnEditSchema } from "@/lib/validators";
 
@@ -7,11 +7,11 @@ export const runtime = "nodejs";
 
 export async function POST(request: Request) {
   try {
-    if (!isFashnConfigured()) {
+    if (!isGeminiConfigured()) {
       return NextResponse.json(
         {
           error:
-            "AI Virtual Fit Studio is not configured yet (missing FASHN_API_KEY in .env.local).",
+            "AI Virtual Fit Studio is not configured yet (missing GEMINI_API_KEY).",
         },
         { status: 503 }
       );
@@ -44,7 +44,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const { jobId } = await startFashnEdit({
+    const { jobId, outputUrl } = await runGeminiEdit({
       imageUrl: parsed.data.imageUrl,
       prompt: parsed.data.prompt,
     });
@@ -52,10 +52,11 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         jobId,
+        outputUrl,
         remainingRuns: quota.remaining,
         resetAtIso: quota.resetAtIso,
       },
-      { status: 202 }
+      { status: 200 }
     );
   } catch (error) {
     const message =

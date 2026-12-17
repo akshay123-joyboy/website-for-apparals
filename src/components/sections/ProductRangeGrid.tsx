@@ -51,10 +51,7 @@ export async function ProductRangeGrid() {
                 )}
               </div>
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy-950 via-navy-950/90 to-transparent p-5 pt-14 text-white">
-                <span className="inline-block rounded-full border border-gold/40 bg-navy-900/80 px-2.5 py-0.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-gold-light">
-                  {garment.gsmRange} &bull; MOQ {garment.moqUnits}
-                </span>
-                <h3 className="mt-2 font-serif text-lg font-bold text-white">
+                <h3 className="font-serif text-lg font-bold text-white">
                   {garment.name}
                 </h3>
                 <p className="mt-1 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-gold-light group-hover:underline">

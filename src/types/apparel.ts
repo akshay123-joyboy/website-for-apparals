@@ -57,6 +57,7 @@ export type TryOnJobStatus =
 
 export interface TryOnStartResponse {
   jobId: string;
+  outputUrl?: string;
   remainingRuns: number;
   resetAtIso: string;
 }

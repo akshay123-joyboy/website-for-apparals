@@ -190,8 +190,13 @@ function StudioContent() {
       if (typeof payload.remainingRuns === "number") {
         setRemainingRuns(payload.remainingRuns);
       }
-      setStatus("in_queue");
-      void pollJobStatus(payload.jobId, 0);
+      if (payload.outputUrl) {
+        setOutputUrl(payload.outputUrl);
+        setStatus("completed");
+      } else {
+        setStatus("in_queue");
+        void pollJobStatus(payload.jobId, 0);
+      }
     } catch (err) {
       setStatus("failed");
       setErrorMessage(
@@ -240,8 +245,13 @@ function StudioContent() {
       if (typeof payload.remainingRuns === "number") {
         setRemainingRuns(payload.remainingRuns);
       }
-      setStatus("in_queue");
-      void pollJobStatus(payload.jobId, 0);
+      if (payload.outputUrl) {
+        setOutputUrl(payload.outputUrl);
+        setStatus("completed");
+      } else {
+        setStatus("in_queue");
+        void pollJobStatus(payload.jobId, 0);
+      }
     } catch (err) {
       setStatus("completed");
       setErrorMessage(
@@ -268,7 +278,7 @@ function StudioContent() {
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
             Select an export block, upload a model photo, and type custom colour,
-            wash, or embroidery instructions for FASHN AI—then carry your specs
+            wash, or embroidery instructions for Gemini AI—then carry your specs
             straight into a sample RFQ.
           </p>
         </div>

@@ -64,17 +64,6 @@ export function GarmentPicker({
                 <p className="mt-0.5 text-xs text-atelier-secondary">
                   {garment.silhouetteType}
                 </p>
-                <div className="mt-2 flex flex-wrap gap-1.5 font-mono text-[11px] text-atelier-ink">
-                  <span className="rounded bg-atelier-muted px-1.5 py-0.5">
-                    {garment.gsmRange}
-                  </span>
-                  <span className="rounded bg-atelier-muted px-1.5 py-0.5">
-                    MOQ {garment.moqUnits}
-                  </span>
-                  <span className="rounded bg-atelier-muted px-1.5 py-0.5">
-                    Sample ${garment.samplePriceUsd}
-                  </span>
-                </div>
               </div>
             </button>
           );

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getGarmentByIdOrSlug } from "@/lib/catalog";
-import { isFashnConfigured, startFashnTryOn } from "@/lib/fashn";
+import { isGeminiConfigured, runGeminiTryOn } from "@/lib/gemini";
 import { consumeTryOnQuota, extractClientIp } from "@/lib/rateLimit";
 import {
   ALLOWED_TRYON_MIME_TYPES,
@@ -13,11 +13,11 @@ export const runtime = "nodejs";
 
 export async function POST(request: Request) {
   try {
-    if (!isFashnConfigured()) {
+    if (!isGeminiConfigured()) {
       return NextResponse.json(
         {
           error:
-            "AI Virtual Fit Studio is not configured yet (missing FASHN_API_KEY in .env.local). Use the garment specs or submit an RFQ directly.",
+            "AI Virtual Fit Studio is not configured yet (missing GEMINI_API_KEY). Add GEMINI_API_KEY in Vercel Environment Variables or .env.local.",
         },
         { status: 503 }
       );
@@ -102,7 +102,7 @@ export async function POST(request: Request) {
       );
     }
 
-    const { jobId } = await startFashnTryOn({
+    const { jobId, outputUrl } = await runGeminiTryOn({
       buyerPhotoBuffer: photoBuffer,
       buyerPhotoMime: file.type,
       garmentPublicImagePath: garment.imagePath,
@@ -113,10 +113,11 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         jobId,
+        outputUrl,
         remainingRuns: quota.remaining,
         resetAtIso: quota.resetAtIso,
       },
-      { status: 202 }
+      { status: 200 }
     );
   } catch (error) {
     const message =

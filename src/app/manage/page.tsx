@@ -640,10 +640,7 @@ export default function ManageCatalogPage() {
                             {g.name}
                           </h3>
                           <p className="text-xs text-atelier-secondary">
-                            {g.category} &bull; {g.gsmRange}
-                          </p>
-                          <p className="mt-1 font-mono text-[11px] text-atelier-copper">
-                            MOQ {g.moqUnits} &bull; Sample ${g.samplePriceUsd}
+                            {g.category}
                           </p>
                         </div>
                       </div>

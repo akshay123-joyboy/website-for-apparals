@@ -86,19 +86,18 @@ export const tryOnEditSchema = z.object({
   imageUrl: z
     .string()
     .trim()
-    .url("Valid preview image URL is required.")
+    .min(20, "Valid preview image is required.")
     .refine((val) => {
+      if (/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(val)) {
+        return true;
+      }
       try {
         const parsed = new URL(val);
-        return (
-          parsed.protocol === "https:" &&
-          (parsed.hostname === "fashn.ai" ||
-            parsed.hostname.endsWith(".fashn.ai"))
-        );
+        return parsed.protocol === "https:";
       } catch {
         return false;
       }
-    }, "Only FASHN preview URLs can be customized."),
+    }, "Valid preview image is required."),
   prompt: z
     .string()
     .trim()

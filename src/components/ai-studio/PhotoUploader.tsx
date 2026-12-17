@@ -140,8 +140,8 @@ export function PhotoUploader({
             Photo Privacy Confirmation:
           </strong>{" "}
           I confirm I have permission to use this photo. Uploaded photos are not
-          stored on {`Dignity's`} servers and are sent ephemerally to
-          FASHN AI solely to generate this preview.{" "}
+          stored on {`Dignity's`} servers and are sent ephemerally to Google
+          Gemini AI solely to generate this preview.{" "}
           <Link
             href="/privacy-policy"
             className="font-medium text-atelier-accent underline"

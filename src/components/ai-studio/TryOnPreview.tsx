@@ -163,18 +163,7 @@ export function TryOnPreview({
         </div>
       </div>
 
-      <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-atelier-border pt-4">
-        <div className="text-xs text-atelier-secondary">
-          Sample price:{" "}
-          <strong className="font-mono text-atelier-ink">
-            ${garment.samplePriceUsd} USD
-          </strong>{" "}
-          (credited on bulk) &bull; Lead time:{" "}
-          <strong className="font-mono text-atelier-ink">
-            {garment.sampleLeadDays}
-          </strong>
-        </div>
-
+      <div className="mt-5 flex flex-wrap items-center justify-end gap-3 border-t border-atelier-border pt-4">
         <div className="flex flex-wrap items-center gap-2.5">
           {outputUrl && (
             <button
