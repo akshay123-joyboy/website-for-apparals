@@ -4,6 +4,34 @@ import crypto from "node:crypto";
 import { getServerEnv } from "@/lib/env";
 import type { GarmentCategory } from "@/types/apparel";
 
+export type GeminiErrorCode =
+  | "MISSING_KEY"
+  | "BILLING_REQUIRED"
+  | "RATE_LIMITED"
+  | "AUTH_ERROR"
+  | "SAFETY_BLOCKED"
+  | "TIMEOUT"
+  | "UPSTREAM_ERROR";
+
+export class GeminiApiError extends Error {
+  statusCode: number;
+  code: GeminiErrorCode;
+  userMessage: string;
+
+  constructor(params: {
+    statusCode: number;
+    code: GeminiErrorCode;
+    userMessage: string;
+    message?: string;
+  }) {
+    super(params.message ?? params.userMessage);
+    this.name = "GeminiApiError";
+    this.statusCode = params.statusCode;
+    this.code = params.code;
+    this.userMessage = params.userMessage;
+  }
+}
+
 interface GeminiPart {
   text?: string;
   inlineData?: {
@@ -21,10 +49,15 @@ interface GeminiResponse {
     content?: {
       parts?: GeminiPart[];
     };
+    finishReason?: string;
   }>;
+  promptFeedback?: {
+    blockReason?: string;
+  };
   error?: {
     message?: string;
     code?: number;
+    status?: string;
   };
 }
 
@@ -67,6 +100,14 @@ function parseDataUri(dataUri: string): { mimeType: string; data: string } {
   return { mimeType: match[1], data: match[2] };
 }
 
+const SAFETY_FINISH_REASONS = new Set([
+  "SAFETY",
+  "IMAGE_SAFETY",
+  "PROHIBITED_CONTENT",
+  "BLOCKLIST",
+  "RECITATION",
+]);
+
 async function callGeminiImageModel(
   parts: Array<
     | { text: string }
@@ -77,35 +118,100 @@ async function callGeminiImageModel(
   const apiKey = env.GEMINI_API_KEY.trim();
 
   if (!apiKey) {
-    throw new Error(
-      "GEMINI_API_KEY is not configured. Add it to your environment variables to enable AI Try-On."
-    );
+    throw new GeminiApiError({
+      statusCode: 503,
+      code: "MISSING_KEY",
+      userMessage:
+        "AI Virtual Fit Studio is not configured yet (missing GEMINI_API_KEY).",
+    });
   }
 
   const model = env.GEMINI_TRYON_MODEL.trim() || "gemini-2.5-flash-image";
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
 
-  const response = await fetch(url, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      "x-goog-api-key": apiKey,
-    },
-    body: JSON.stringify({
-      contents: [{ parts }],
-      generationConfig: {
-        responseModalities: ["IMAGE"],
+  let response: Response;
+  try {
+    response = await fetch(url, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "x-goog-api-key": apiKey,
       },
-    }),
-    cache: "no-store",
-  });
+      body: JSON.stringify({
+        contents: [{ role: "user", parts }],
+        generationConfig: {
+          responseModalities: ["IMAGE"],
+        },
+      }),
+      cache: "no-store",
+      signal: AbortSignal.timeout(55_000),
+    });
+  } catch (error) {
+    if (
+      error instanceof Error &&
+      (error.name === "TimeoutError" || error.name === "AbortError")
+    ) {
+      throw new GeminiApiError({
+        statusCode: 504,
+        code: "TIMEOUT",
+        userMessage:
+          "AI Virtual Fit Studio timed out while generating the preview. Please retry.",
+      });
+    }
+    throw error;
+  }
 
   const payload = (await response.json().catch(() => ({}))) as GeminiResponse;
 
   if (!response.ok) {
-    throw new Error(
-      payload.error?.message || `Gemini API error (${response.status})`
-    );
+    const rawMessage =
+      payload.error?.message || `Gemini API error (${response.status})`;
+    console.error("[Gemini API Error]", {
+      status: response.status,
+      model,
+      message: rawMessage,
+    });
+
+    if (response.status === 429) {
+      if (/limit:\s*0|free_tier/i.test(rawMessage)) {
+        throw new GeminiApiError({
+          statusCode: 503,
+          code: "BILLING_REQUIRED",
+          userMessage:
+            "AI Virtual Fit Studio is temporarily unavailable because Gemini image generation billing/quota is not active on the server API key.",
+          message: rawMessage,
+        });
+      }
+      throw new GeminiApiError({
+        statusCode: 429,
+        code: "RATE_LIMITED",
+        userMessage:
+          "AI Virtual Fit Studio is currently busy. Please wait a moment and try again.",
+        message: rawMessage,
+      });
+    }
+
+    if (
+      response.status === 401 ||
+      response.status === 403 ||
+      (response.status === 400 && /api.?key|invalid/i.test(rawMessage))
+    ) {
+      throw new GeminiApiError({
+        statusCode: 503,
+        code: "AUTH_ERROR",
+        userMessage:
+          "AI Virtual Fit Studio is temporarily unavailable due to an API key configuration issue.",
+        message: rawMessage,
+      });
+    }
+
+    throw new GeminiApiError({
+      statusCode: 502,
+      code: "UPSTREAM_ERROR",
+      userMessage:
+        "AI Virtual Fit Studio could not generate a preview right now. Please try again.",
+      message: rawMessage,
+    });
   }
 
   const candidateParts = payload.candidates?.[0]?.content?.parts ?? [];
@@ -123,9 +229,23 @@ async function callGeminiImageModel(
     }
   }
 
-  throw new Error(
-    "Gemini did not return a try-on image. Please try a clearer front-facing photo."
-  );
+  const blockReason = payload.promptFeedback?.blockReason;
+  const finishReason = payload.candidates?.[0]?.finishReason;
+  if (blockReason || (finishReason && SAFETY_FINISH_REASONS.has(finishReason))) {
+    throw new GeminiApiError({
+      statusCode: 422,
+      code: "SAFETY_BLOCKED",
+      userMessage:
+        "This photo could not be processed by the AI safety filter. Please try a clearer, well-lit front-facing photo.",
+    });
+  }
+
+  throw new GeminiApiError({
+    statusCode: 502,
+    code: "UPSTREAM_ERROR",
+    userMessage:
+      "Gemini did not return a try-on image. Please try a clearer front-facing photo.",
+  });
 }
 
 export async function runGeminiTryOn(params: {

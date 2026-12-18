@@ -80,7 +80,7 @@ export async function sendRfqEmails(params: {
     </div>
   `;
 
-  await resend.emails.send({
+  const factoryRes = await resend.emails.send({
     from: env.RFQ_FROM_EMAIL,
     to: env.RFQ_TO_EMAIL,
     replyTo: data.email,
@@ -96,7 +96,18 @@ export async function sendRfqEmails(params: {
       : undefined,
   });
 
-  // Send buyer confirmation
+  if (factoryRes.error) {
+    console.error("[Resend RFQ Error]", factoryRes.error);
+    const errMsg = factoryRes.error.message || "Failed to send RFQ email.";
+    if (/testing emails|verify a domain/i.test(errMsg)) {
+      throw new Error(
+        "Email delivery is restricted to your Resend account email until a domain is verified in Resend (and RFQ_FROM_EMAIL is updated)."
+      );
+    }
+    throw new Error(errMsg);
+  }
+
+  // Send buyer confirmation (non-fatal if Resend domain isn't verified yet)
   const buyerHtml = `
     <div style="font-family: sans-serif; color: #151514; max-width: 600px;">
       <h2>Quote Request Received (${escapeHtml(referenceId)})</h2>
@@ -111,12 +122,22 @@ export async function sendRfqEmails(params: {
     </div>
   `;
 
-  await resend.emails.send({
-    from: env.RFQ_FROM_EMAIL,
-    to: data.email,
-    subject: `${SITE_CONFIG.brandName}: RFQ Received (${referenceId}) — 24h Quote SLA`,
-    html: buyerHtml,
-  });
+  try {
+    const buyerRes = await resend.emails.send({
+      from: env.RFQ_FROM_EMAIL,
+      to: data.email,
+      subject: `${SITE_CONFIG.brandName}: RFQ Received (${referenceId}) — 24h Quote SLA`,
+      html: buyerHtml,
+    });
+    if (buyerRes.error) {
+      console.warn(
+        "[Resend Buyer Confirmation Warning]",
+        buyerRes.error.message
+      );
+    }
+  } catch (err) {
+    console.warn("[Resend Buyer Confirmation Warning]", err);
+  }
 
   return { delivered: true, mode: "resend" };
 }

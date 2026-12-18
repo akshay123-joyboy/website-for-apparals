@@ -1,7 +1,15 @@
 import { NextResponse } from "next/server";
 import { getGarmentByIdOrSlug } from "@/lib/catalog";
-import { isGeminiConfigured, runGeminiTryOn } from "@/lib/gemini";
-import { consumeTryOnQuota, extractClientIp } from "@/lib/rateLimit";
+import {
+  GeminiApiError,
+  isGeminiConfigured,
+  runGeminiTryOn,
+} from "@/lib/gemini";
+import {
+  consumeTryOnQuota,
+  extractClientIp,
+  refundTryOnQuota,
+} from "@/lib/rateLimit";
 import {
   ALLOWED_TRYON_MIME_TYPES,
   MAX_TRYON_IMAGE_BYTES,
@@ -10,8 +18,12 @@ import {
 } from "@/lib/validators";
 
 export const runtime = "nodejs";
+export const maxDuration = 60;
 
 export async function POST(request: Request) {
+  let clientIp = "";
+  let quotaConsumed = false;
+
   try {
     if (!isGeminiConfigured()) {
       return NextResponse.json(
@@ -89,7 +101,7 @@ export async function POST(request: Request) {
     }
 
     // Consume rate-limit quota only after validating input
-    const clientIp = extractClientIp(request);
+    clientIp = extractClientIp(request);
     const quota = await consumeTryOnQuota(clientIp);
     if (!quota.allowed) {
       const message =
@@ -101,6 +113,7 @@ export async function POST(request: Request) {
         { status: 429 }
       );
     }
+    quotaConsumed = true;
 
     const { jobId, outputUrl } = await runGeminiTryOn({
       buyerPhotoBuffer: photoBuffer,
@@ -120,6 +133,15 @@ export async function POST(request: Request) {
       { status: 200 }
     );
   } catch (error) {
+    if (quotaConsumed && clientIp) {
+      await refundTryOnQuota(clientIp).catch(() => {});
+    }
+    if (error instanceof GeminiApiError) {
+      return NextResponse.json(
+        { error: error.userMessage, code: error.code },
+        { status: error.statusCode }
+      );
+    }
     const message =
       error instanceof Error ? error.message : "Failed to start AI Try-On.";
     return NextResponse.json({ error: message }, { status: 500 });

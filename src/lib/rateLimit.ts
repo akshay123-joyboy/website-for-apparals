@@ -70,6 +70,49 @@ async function incrementUpstashCounter(
   }
 }
 
+async function decrementUpstashCounter(key: string): Promise<boolean> {
+  const env = getServerEnv();
+  if (!env.UPSTASH_REDIS_REST_URL || !env.UPSTASH_REDIS_REST_TOKEN) {
+    return false;
+  }
+
+  const baseUrl = env.UPSTASH_REDIS_REST_URL.replace(/\/+$/, "");
+  const headers = {
+    Authorization: `Bearer ${env.UPSTASH_REDIS_REST_TOKEN}`,
+    "Content-Type": "application/json",
+  };
+
+  try {
+    const decrRes = await fetch(
+      `${baseUrl}/decr/${encodeURIComponent(key)}`,
+      {
+        method: "POST",
+        headers,
+        cache: "no-store",
+      }
+    );
+    if (!decrRes.ok) return false;
+    const data = (await decrRes.json()) as { result?: number };
+    if (typeof data.result === "number" && data.result < 0) {
+      await fetch(`${baseUrl}/set/${encodeURIComponent(key)}/0/KEEPTTL`, {
+        method: "POST",
+        headers,
+        cache: "no-store",
+      }).catch(() => {});
+    }
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function decrementMemoryCounter(key: string): void {
+  const existing = memoryBuckets.get(key);
+  if (existing && existing.count > 0) {
+    existing.count -= 1;
+  }
+}
+
 function incrementMemoryCounter(
   key: string,
   windowSeconds: number
@@ -101,7 +144,7 @@ export function extractClientIp(request: Request): string {
 
 /**
  * Enforces both per-IP Try-On credits and a global daily circuit breaker
- * so automated bots cannot drain FASHN API credits across rotating IPs.
+ * so automated bots cannot drain Gemini API credits across rotating IPs.
  */
 export async function consumeTryOnQuota(
   clientIp: string
@@ -155,6 +198,24 @@ export async function consumeTryOnQuota(
     resetAtIso: new Date(mem.resetAtMs).toISOString(),
     reason: mem.count <= maxPerIp ? undefined : "ip_limit",
   };
+}
+
+/**
+ * Refunds one try-on quota unit if the upstream Gemini call fails so
+ * customers do not lose credits on server/upstream errors.
+ */
+export async function refundTryOnQuota(clientIp: string): Promise<void> {
+  const todayKey = new Date().toISOString().slice(0, 10);
+  const ipKey = `tryon:ip:${clientIp}`;
+  const globalKey = `tryon:global:${todayKey}`;
+
+  const [globalOk, ipOk] = await Promise.all([
+    decrementUpstashCounter(globalKey),
+    decrementUpstashCounter(ipKey),
+  ]);
+
+  if (!globalOk) decrementMemoryCounter(globalKey);
+  if (!ipOk) decrementMemoryCounter(ipKey);
 }
 
 /**
